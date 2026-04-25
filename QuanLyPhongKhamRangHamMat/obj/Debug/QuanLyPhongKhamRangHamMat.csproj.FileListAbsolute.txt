@@ -1,0 +1,12 @@
+D:\Cao Hai\QuanLyPhongKhamRangHamMat\QuanLyPhongKhamRangHamMat\obj\Debug\QuanLyPhongKhamRangHamMat.csproj.AssemblyReference.cache
+D:\Cao Hai\QuanLyPhongKhamRangHamMat\QuanLyPhongKhamRangHamMat\obj\Debug\QuanLyPhongKhamRangHamMat.GUI.FrmBenhNhan.resources
+D:\Cao Hai\QuanLyPhongKhamRangHamMat\QuanLyPhongKhamRangHamMat\obj\Debug\QuanLyPhongKhamRangHamMat.Properties.Resources.resources
+D:\Cao Hai\QuanLyPhongKhamRangHamMat\QuanLyPhongKhamRangHamMat\obj\Debug\QuanLyPhongKhamRangHamMat.csproj.GenerateResource.cache
+D:\Cao Hai\QuanLyPhongKhamRangHamMat\QuanLyPhongKhamRangHamMat\obj\Debug\QuanLyPhongKhamRangHamMat.csproj.CoreCompileInputs.cache
+D:\Cao Hai\QuanLyPhongKhamRangHamMat\QuanLyPhongKhamRangHamMat\bin\Debug\QuanLyPhongKhamRangHamMat.exe.config
+D:\Cao Hai\QuanLyPhongKhamRangHamMat\QuanLyPhongKhamRangHamMat\bin\Debug\QuanLyPhongKhamRangHamMat.exe
+D:\Cao Hai\QuanLyPhongKhamRangHamMat\QuanLyPhongKhamRangHamMat\bin\Debug\QuanLyPhongKhamRangHamMat.pdb
+D:\Cao Hai\QuanLyPhongKhamRangHamMat\QuanLyPhongKhamRangHamMat\bin\Debug\FontAwesome.Sharp.dll
+d:\Cao Hai\QuanLyPhongKhamRangHamMat\QuanLyPhongKhamRangHamMat\obj\Debug\QuanLyPh.F8F9FD0A.Up2Date
+D:\Cao Hai\QuanLyPhongKhamRangHamMat\QuanLyPhongKhamRangHamMat\obj\Debug\QuanLyPhongKhamRangHamMat.exe
+D:\Cao Hai\QuanLyPhongKhamRangHamMat\QuanLyPhongKhamRangHamMat\obj\Debug\QuanLyPhongKhamRangHamMat.pdb
